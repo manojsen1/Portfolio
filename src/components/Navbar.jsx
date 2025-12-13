@@ -21,30 +21,30 @@ function Navbar({ menuOpen, setMenuOpen }) {
               &#9776;
             </div>
             <div className="hidden md:flex items-center space-x-8">
-              <a
+              <a 
                 href="#home"
-                className="text-gray-300 hove:text-white transition-colors"
+                className="text-gray-300 hove:text-white transition-colors hover:border-b-1 border-blue-500"
               >
                 {" "}
                 Home
               </a>
               <a
                 href="#about"
-                className="text-gray-300 hove:text-white transition-colors"
+                className="text-gray-300 hove:text-white transition-colors  hover:border-b-1 border-blue-500"
               >
                 {" "}
                 About{" "}
               </a>
               <a
                 href="#projects"
-                className="text-gray-300 hove:text-white transition-colors"
+                className="text-gray-300 hove:text-white transition-colors hover:border-b-1 border-blue-500"
               >
                 {" "}
                 Projects{" "}
               </a>
               <a
                 href="#contact"
-                className="text-gray-300 hove:text-white transition-colors"
+                className="text-gray-300 hove:text-white transition-colors hover:border-b-1 border-blue-500"
               >
                 {" "}
                 Contact{" "}
