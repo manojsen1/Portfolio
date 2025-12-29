@@ -1,9 +1,34 @@
-import React, { useEffect } from "react";
+import React, { useEffect, useState } from "react";
 
 function Navbar({ menuOpen, setMenuOpen }) {
   useEffect(() => {
     document.body.style.overflow = menuOpen ? "hidden" : "";
   }, [menuOpen]);
+
+  const sections = ["home", "about", "projects", "contact"];
+  const [active, setActive] = useState("home");
+
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            setActive(entry.target.id);
+          }
+        });
+      },
+      {
+        threshold: 0.6,
+      }
+    );
+
+    sections.forEach((id) => {
+      const el = document.getElementById(id);
+      if (el) observer.observe(el);
+    });
+
+    return () => observer.disconnect();
+  }, []);
 
   return (
     <>
@@ -21,33 +46,78 @@ function Navbar({ menuOpen, setMenuOpen }) {
               &#9776;
             </div>
             <div className="hidden md:flex items-center space-x-8">
-              <a 
+              <a
                 href="#home"
-                className="text-gray-300 hove:text-white transition-colors hover:border-b-1 border-blue-500"
+                onClick={() => setActive("home")}
+                className={`
+               text-gray-300
+               transition-all
+               duration-200
+               border-b-2
+                ${
+                active === "home"
+              ? "    text-white border-blue-500 bg-linear-to-r from-blue-300 to-gray-600 rounded"
+              : "    border-transparent hover:text-white hover:border-blue-500"
+                }
+                active:scale-95
+              `}
               >
-                {" "}
                 Home
               </a>
-              <a
+
+               <a
                 href="#about"
-                className="text-gray-300 hove:text-white transition-colors  hover:border-b-1 border-blue-500"
+                onClick={() => setActive("about")}
+                className={`
+               text-gray-300
+               transition-all
+               duration-200
+               border-b-2
+                ${
+                active === "about"
+              ? "    text-white border-blue-500 bg-linear-to-r from-blue-300 to-gray-600 rounded"
+              : "    border-transparent hover:text-white hover:border-blue-500"
+                }
+                active:scale-95
+              `}
               >
-                {" "}
-                About{" "}
+                About
               </a>
               <a
                 href="#projects"
-                className="text-gray-300 hove:text-white transition-colors hover:border-b-1 border-blue-500"
+                onClick={() => setActive("projects")}
+                className={`
+               text-gray-300
+               transition-all
+               duration-200
+               border-b-2
+                ${
+                active === "projects"
+              ? "    text-white border-blue-500 bg-linear-to-r from-blue-300 to-gray-600 rounded"
+              : "    border-transparent hover:text-white hover:border-blue-500"
+                }
+                active:scale-95
+              `}
               >
-                {" "}
-                Projects{" "}
+                Projects
               </a>
               <a
                 href="#contact"
-                className="text-gray-300 hove:text-white transition-colors hover:border-b-1 border-blue-500"
+                onClick={() => setActive("contact")}
+                className={`
+               text-gray-300
+               transition-all
+               duration-200
+               border-b-2
+                ${
+                active === "contact"
+              ? "    text-white border-blue-500 bg-linear-to-r from-blue-300 to-gray-600 rounded"
+              : "    border-transparent hover:text-white hover:border-blue-500"
+                }
+                active:scale-95
+              `}
               >
-                {" "}
-                Contact{" "}
+                Contact
               </a>
             </div>
           </div>
