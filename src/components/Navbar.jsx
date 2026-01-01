@@ -56,7 +56,7 @@ function Navbar({ menuOpen, setMenuOpen }) {
                border-b-2
                 ${
                 active === "home"
-              ? "    text-white border-blue-500 bg-linear-to-r from-blue-300 to-gray-600 rounded"
+              ? "    text-white border-orange-500 bg-gray-900 rounded shadow-xl"
               : "    border-transparent hover:text-white hover:border-blue-500"
                 }
                 active:scale-95
@@ -75,7 +75,7 @@ function Navbar({ menuOpen, setMenuOpen }) {
                border-b-2
                 ${
                 active === "about"
-              ? "    text-white border-blue-500 bg-linear-to-r from-blue-300 to-gray-600 rounded"
+              ? "    text-white border-orange-500 bg-gray-900 rounded shadow-xl"
               : "    border-transparent hover:text-white hover:border-blue-500"
                 }
                 active:scale-95
@@ -93,7 +93,7 @@ function Navbar({ menuOpen, setMenuOpen }) {
                border-b-2
                 ${
                 active === "projects"
-              ? "    text-white border-blue-500 bg-linear-to-r from-blue-300 to-gray-600 rounded"
+              ? "    text-white border-orange-600 bg-gray-900 rounded shadow-xl"
               : "    border-transparent hover:text-white hover:border-blue-500"
                 }
                 active:scale-95
@@ -111,7 +111,7 @@ function Navbar({ menuOpen, setMenuOpen }) {
                border-b-2
                 ${
                 active === "contact"
-              ? "    text-white border-blue-500 bg-linear-to-r from-blue-300 to-gray-600 rounded"
+              ? "    text-white border-orange-500 bg-gray-900 rounded shadow-xl"
               : "    border-transparent hover:text-white hover:border-blue-500"
                 }
                 active:scale-95

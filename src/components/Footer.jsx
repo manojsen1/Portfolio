@@ -6,7 +6,7 @@ import { assets } from "../assets/assets";
 function Footer() {
   //#3295a7
   return (
-    <div className="flex items-center justify-between gap-4 py-3 mt-20 bg-grey-900 border-t border-gray-300 bg-[#3295a7] ">
+    <div className="flex items-center justify-between gap-4 py-3 mt-20 bg-grey-900 border-t border-gray-300 bg-[#3295a7] shadow-2xl">
       <div className="flex flex-col md:flex-row items-center md:justify-between gap-3 px-4 w-full">
         <img src={assets.logo} alt="" width={150} />
         <p className="flex-1  border-l-1  border-white pl-2 md:border-l-0 md:pl-6  text-sm text-white md:text-left  ">
