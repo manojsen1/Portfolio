@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from "react";
+// border-orange-500 bg-gray-900
 
 function Navbar({ menuOpen, setMenuOpen }) {
   useEffect(() => {
@@ -50,13 +51,13 @@ function Navbar({ menuOpen, setMenuOpen }) {
                 href="#home"
                 onClick={() => setActive("home")}
                 className={`
-               text-gray-300
+               text-gray-500
                transition-all
                duration-200
                border-b-2
                 ${
                 active === "home"
-              ? "    text-white border-orange-500 bg-gray-900 rounded shadow-xl"
+              ? "    text-white rounded shadow-xl"
               : "    border-transparent hover:text-white hover:border-blue-500"
                 }
                 active:scale-95
@@ -69,13 +70,13 @@ function Navbar({ menuOpen, setMenuOpen }) {
                 href="#about"
                 onClick={() => setActive("about")}
                 className={`
-               text-gray-300
+               text-gray-500
                transition-all
                duration-200
                border-b-2
                 ${
                 active === "about"
-              ? "    text-white border-orange-500 bg-gray-900 rounded shadow-xl"
+              ? "    text-white rounded shadow-xl"
               : "    border-transparent hover:text-white hover:border-blue-500"
                 }
                 active:scale-95
@@ -87,13 +88,13 @@ function Navbar({ menuOpen, setMenuOpen }) {
                 href="#projects"
                 onClick={() => setActive("projects")}
                 className={`
-               text-gray-300
+               text-gray-500
                transition-all
                duration-200
                border-b-2
                 ${
                 active === "projects"
-              ? "    text-white border-orange-600 bg-gray-900 rounded shadow-xl"
+              ? "    text-white rounded shadow-xl"
               : "    border-transparent hover:text-white hover:border-blue-500"
                 }
                 active:scale-95
@@ -105,13 +106,13 @@ function Navbar({ menuOpen, setMenuOpen }) {
                 href="#contact"
                 onClick={() => setActive("contact")}
                 className={`
-               text-gray-300
+               text-gray-500
                transition-all
                duration-200
                border-b-2
                 ${
                 active === "contact"
-              ? "    text-white border-orange-500 bg-gray-900 rounded shadow-xl"
+              ? "    text-white rounded shadow-xl"
               : "    border-transparent hover:text-white hover:border-blue-500"
                 }
                 active:scale-95

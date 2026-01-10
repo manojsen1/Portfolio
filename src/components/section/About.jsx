@@ -12,7 +12,7 @@ function About() {
   ];
 
   const backendSkills = ["Node.js", "Python", "MongoDB", "Express JS", "JWT"];
-   const tools = ["GitHub", "Postman", "Docker", "CI CD"];
+   const tools = ["GitHub", "Postman", "Docker",];
   return (
     <section
       id="about"
