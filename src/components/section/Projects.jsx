@@ -31,7 +31,7 @@ function Projects() {
                     >
                       {tech}
                     </span>
-                  )
+                  ),
                 )}
               </div>
 
@@ -55,6 +55,96 @@ function Projects() {
               </div>
             </div>
             <div className="p-6 rounded-xl border border-white/10 hover:-translate-y-1 hover:border-blue-500/30 hover:shadow-[0_2px_8px_rgba(59,130,246,0.2)] transition">
+              <h3 className="text-xl font-bold mb-2">Gsap-Animation</h3>
+              <p className="text-gray-400 mb-4">
+                GSAP Animation Website Built an interactive web application
+                using GSAP (GreenSock Animation Platform) with smooth
+                scroll-based animations, dynamic transitions, and responsive UI
+                — demonstrating strong frontend development and animation
+                skills..
+              </p>
+              <div className="flex flex-wrap gap-2 mb-4">
+                {["React", "Tailwind CSS", "Gsap", "Gsap ScrollTrigger"].map(
+                  (tech, key) => (
+                    <span
+                      key={key}
+                      className="bg-blue-500/10 text-blue-500 py-1 px-3 rounded-full text-sm hover:bg-blue-500/20 
+                                    hover:shadow-[0_2px_8px_rgba(59,130,246,0.1)] transition-all
+                    "
+                    >
+                      {tech}
+                    </span>
+                  ),
+                )}
+              </div>
+
+              <div className="flex justify-between items-center">
+                <a
+                  href="#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-blue-400 hover:text-blue-300 transition-colors my-4"
+                >
+                  View Project →
+                </a>
+                <a
+                  href="https://github.com/manojsen1/Gsap-Animation"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-green-400 hover:text-green-300 transition-colors gap-2"
+                >
+                  Git-Hub Code →
+                </a>
+              </div>
+            </div>
+            <div className="p-6 rounded-xl border border-white/10 hover:-translate-y-1 hover:border-blue-500/30 hover:shadow-[0_2px_8px_rgba(59,130,246,0.2)] transition">
+              <h3 className="text-xl font-bold mb-2">Obys-agency</h3>
+              <p className="text-gray-400 mb-4">
+                Obys Agency Clone Developed a dynamic and visually rich agency
+                website clone using HTML, CSS, JavaScript, and GSAP — featuring
+                scroll-based animations, smooth transitions, and a modern UI
+                that replicates professional-grade web experiences.
+              </p>
+              <div className="flex flex-wrap gap-2 mb-4">
+                {[
+                  "HTML",
+                  "JavaScript",
+                  " CSS",
+                  "Gsap",
+                  "Gsap ScrollTrigger",
+                ].map((tech, key) => (
+                  <span
+                    key={key}
+                    className="bg-blue-500/10 text-blue-500 py-1 px-3 rounded-full text-sm hover:bg-blue-500/20 
+                                    hover:shadow-[0_2px_8px_rgba(59,130,246,0.1)] transition-all
+                    "
+                  >
+                    {tech}
+                  </span>
+                ))}
+              </div>
+
+              <div className="flex justify-between items-center">
+                <a
+                  href="#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-blue-400 hover:text-blue-300 transition-colors my-4"
+                >
+                  View Project →
+                </a>
+                <a
+                  href="https://github.com/manojsen1/Obys-agency"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-green-400 hover:text-green-300 transition-colors gap-2"
+                >
+                  Git-Hub Code →
+                </a>
+              </div>
+            </div>
+
+            <div className="p-6 rounded-xl border border-white/10 hover:-translate-y-1 hover:border-blue-500/30 hover:shadow-[0_2px_8px_rgba(59,130,246,0.2)] transition">
               <h3 className="text-xl font-bold mb-2"> AI Resume Builder</h3>
               <p className="text-gray-400 mb-4">
                 We can make the resume with help of ai and download it in pdf
@@ -71,7 +161,7 @@ function Projects() {
                     >
                       {tech}
                     </span>
-                  )
+                  ),
                 )}
               </div>
 
@@ -117,7 +207,7 @@ function Projects() {
                     >
                       {tech}
                     </span>
-                  )
+                  ),
                 )}
               </div>
 
